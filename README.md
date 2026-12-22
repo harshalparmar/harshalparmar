@@ -2,8 +2,9 @@
 
 #### Founder & CEO by day and Open Source Contributor by night
 
-Founder & CEO at [Reaion Systems](https://www.reaion.com/) & [Operative Network](https://www.operativenetwork.com);<br>
-Based in Pune;<br>
+Founder & CEO at [Anuragya Private Limited](https://www.anuragya.com/)<br>
+My Work Lab [Reaion Systems](https://www.reaion.com)<br>
+Based in Pune<br>
 
 - I use daily: `.js, .ts, .html, .css`
 - I'm mostly active within the **Developer Community**
